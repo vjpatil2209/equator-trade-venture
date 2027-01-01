@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Equator Trade Venture</title>
+<meta name="claude:search" content="Website of Equator Trade Venture, an exporter of agricultural products from India. Buyers filter rice, grains, spices, pulses, oilseeds and fresh produce, see how an export order runs, and send an enquiry by form, WhatsApp or email. Turmeric-yellow page with an illustrated row of open jute sacks. Also: export company landing page, buyer enquiry or RFQ form.">
+<meta name="description" content="Equator Trade Venture exports agricultural products from India: rice, grains, spices, pulses, oilseeds and fresh produce, sourced to your requirement. Send your specification, quantity and port for a quotation.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23123d2a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23f7b71d'/%3E%3Cpath d='M0 16h32' stroke='%23123d2a' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Saira:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--sun:#f7b71d;--leaf:#123d2a;--red:#b92a18;--ink:#14261c;--pale:#fff4d3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Saira,"Arial Narrow",sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px);font-weight:700}
+h2{font-size:clamp(30px,3.6vw,42px);font-weight:700}
+h3{font-size:22px;font-weight:700}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{width:min(1240px,100% - max(10vw,32px));margin-inline:auto}
+.band{padding-block:clamp(48px,6vw,88px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:0;border-radius:4px;background:var(--red);color:#fff;font:600 17px "Work Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#971f10}
+.btn.alt{background:var(--leaf)}.btn.alt:hover{background:#0a2a1c}
+.btn[disabled]{opacity:.6;cursor:wait}
+
+header{position:sticky;top:0;z-index:5;background:var(--leaf);color:#fff}
+header .in{display:flex;align-items:center;gap:8px 28px;min-height:64px}
+.logo{font:400 21px/1 "Saira Stencil One",Saira,sans-serif;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:28px}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+header .btn{min-height:44px;padding:8px 18px;background:var(--sun);color:var(--ink);white-space:nowrap}
+header .btn:hover{background:#ffd05a}
+
+.hero{background:var(--sun);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end;padding-top:clamp(32px,4.5vw,60px)}
+.hero .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.hero svg{display:block;width:100%;height:clamp(300px,36vw,500px);margin-top:12px}
+.hero svg a{cursor:pointer}
+.hero svg .sack{transition:transform .2s}
+.hero svg a:hover .sack,.hero svg a:focus-visible .sack{transform:translateY(-10px)}
+.sack text{font:400 31px "Saira Stencil One",Saira,sans-serif;fill:#3c2a12;text-anchor:middle}
+
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:36px}
+.goods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 24px}
+.goods article{display:flex;flex-direction:column}
+.goods svg{display:block;width:100%;height:150px;border-radius:4px;margin-bottom:16px}
+.goods p{font-size:16px;margin-top:8px}
+.goods .spec{color:#4a5b50;margin-bottom:10px}
+.goods a{margin-top:auto;color:var(--red);font-weight:600;min-height:44px;display:flex;align-items:center;text-underline-offset:4px}
+.goods .other{background:var(--sun);border-radius:4px;padding:24px}
+.goods .other a{color:var(--ink)}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.pick button{min-height:44px;padding:8px 18px;border:1.5px solid var(--leaf);border-radius:4px;background:#fff;color:var(--leaf);font:600 16px "Work Sans",sans-serif;cursor:pointer}
+.pick button:hover{background:var(--pale)}
+.pick button[aria-pressed=true]{background:var(--leaf);color:#fff}
+
+.about{background:var(--pale)}
+.about .top{align-items:start;margin:0}
+.about p+p{margin-top:14px}
+#regs{display:flex;flex-wrap:wrap;gap:16px 48px;margin:32px 0 0;padding-top:24px;border-top:2px solid var(--leaf)}
+#regs:empty{display:none}
+#regs dt{font-weight:600}#regs dd{margin:0;overflow-wrap:anywhere}
+
+.steps{background:var(--leaf);color:#fff}
+.steps ol{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px 24px}
+.steps li{border-top:3px solid var(--sun);padding-top:18px;position:relative}
+.steps li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;background:var(--sun)}
+.steps li p{margin-top:8px;font-size:16px;color:#dcebe1}
+
+.ship{background:var(--pale)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px}
+.trio h2{grid-column:1/-1}.trio p{margin-top:10px}
+.ship ul{margin:12px 0 0;padding-left:20px}.ship li{padding:3px 0}
+.ship li::marker{color:var(--red)}
+
+.ask{background:var(--sun)}
+.ask .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:36px 56px;align-items:start}
+.ask .side p{margin-top:16px}
+.ask dl{margin:24px 0 0}.ask dt{font-weight:600}.ask dd{margin:0 0 12px;overflow-wrap:anywhere}
+form,#done{background:#fff;padding:clamp(20px,3vw,36px);border-radius:6px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.wide{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+label i{font-style:normal;font-weight:400;color:#56655b}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid #7d8c82;border-radius:4px;background:#fff;color:var(--ink);font:16px "Work Sans",sans-serif}
+textarea{min-height:110px;resize:vertical;display:block}
+.qty{display:grid;grid-template-columns:1fr 1.2fr;gap:8px}
+.trap{position:absolute;left:-9999px}
+#note{font-size:16px}#note:empty{display:none}
+#fall{display:flex;flex-wrap:wrap;gap:10px}#fall:empty{display:none}
+[hidden]{display:none!important}
+
+footer{background:var(--leaf);color:#fff;padding-block:36px}
+footer .in{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}
+footer p{font-size:15px;flex-basis:100%;max-width:none;color:#dcebe1}
+footer a{overflow-wrap:anywhere}
+#chat{position:fixed;z-index:4;right:max(16px,env(safe-area-inset-right));bottom:16px;background:#0b6b3a;box-shadow:0 0 0 2px #fff}
+#chat:hover{background:#08532d}
+
+@media(max-width:1000px){.goods{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps ol{grid-template-columns:1fr;gap:0;border-left:3px solid var(--sun);margin-left:8px}
+ .steps li{border:0;padding:0 0 26px 26px}.steps li:last-child{padding-bottom:0}.steps li::before{top:3px;left:-10px}}
+@media(max-width:960px){nav{display:none}}
+@media(max-width:800px){.hero .in,.top,.ask .in,.trio{grid-template-columns:1fr}}
+@media(max-width:480px){form{grid-template-columns:1fr}.logo{font-size:17px}.goods{gap:28px 16px}.goods svg{height:110px}.goods h3{font-size:20px}.goods .other{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<script>
+/* ------------------------------------------------------------------
+   YOUR SETTINGS: edit only the text between the quotes.
+   Anything left empty is simply not shown on the website.
+------------------------------------------------------------------- */
+const CONFIG = {
+  formKey:  "acf20f52-28ef-4a31-9293-40e7dffc54b1",  // free access key from https://web3forms.com. Enquiries are then emailed to you.
+  email:    "vjpatil029@gmail.com",   // email shown to buyers
+  whatsapp: "918788873753",           // with country code, digits only
+  phone:    "+91 87888 73753",        // as you want it displayed
+  address:  "India",                  // replace with your office address
+
+  // Registrations: fill in a number ONLY after you receive it. It then appears in "About us".
+  registrations: {
+    "IEC (DGFT)":        "",
+    "APEDA RCMC":        "",
+    "Spices Board CRES": "",
+    "FSSAI licence":     "",
+    "GSTIN":             ""
+  }
+};
+
+/* YOUR PRODUCTS: edit, add or remove lines.
+   group = filter button the product appears under
+   kind  = picture: rice, maize, wheat, millet, chilli, turmeric, cumin, coriander, pulses, pigeonpea,
+           greengram, lentil, groundnut, sesame, onion, grape, pomegranate, mango, banana
+   sack  = name on the sack at the top of the page (first five are used; leave out to skip) */
+const PRODUCTS = [
+  {name:"Rice",           group:"Rice and grains", kind:"rice",   sack:"RICE",   about:"Basmati and non-basmati, raw, steamed or parboiled.", spec:"Variety, grain length, broken %"},
+  {name:"Maize",          group:"Rice and grains", kind:"maize",  sack:"MAIZE",  about:"Yellow maize for feed, starch and milling.", spec:"Moisture, use, aflatoxin limit"},
+  {name:"Wheat",          group:"Rice and grains", kind:"wheat",  about:"Milling wheat and durum.", spec:"Protein %, moisture, test weight"},
+  {name:"Millets",        group:"Rice and grains", kind:"millet", about:"Sorghum (jowar), pearl (bajra) and finger millet (ragi).", spec:"Type, purity %, food or feed use"},
+  {name:"Dry red chilli", group:"Spices", kind:"chilli",    sack:"CHILLI",   about:"Whole with or without stem, crushed, or powder.", spec:"Variety, colour value, heat (SHU)"},
+  {name:"Turmeric",       group:"Spices", kind:"turmeric",  sack:"TURMERIC", about:"Fingers, bulbs and ground powder.", spec:"Curcumin %, polished or not"},
+  {name:"Cumin seed",     group:"Spices", kind:"cumin",     about:"Whole seed and ground cumin.", spec:"Purity %, whole or ground"},
+  {name:"Coriander seed", group:"Spices", kind:"coriander", about:"Whole, split and ground coriander.", spec:"Colour grade, split %"},
+  {name:"Chickpeas",      group:"Pulses", kind:"pulses",    sack:"CHICKPEAS", about:"Kabuli and desi.", spec:"Type, size in mm or count"},
+  {name:"Pigeon peas",    group:"Pulses", kind:"pigeonpea", about:"Whole tur, or split as toor dal.", spec:"Whole or split, polish"},
+  {name:"Green gram",     group:"Pulses", kind:"greengram", about:"Whole moong and split moong dal.", spec:"Size, whole, split or washed"},
+  {name:"Lentils",        group:"Pulses", kind:"lentil",    about:"Masoor, whole or split.", spec:"Size, whole or split, colour"},
+  {name:"Groundnuts",     group:"Oilseeds", kind:"groundnut", about:"Kernels, blanched kernels and in shell.", spec:"Bold or Java, count per ounce"},
+  {name:"Sesame seed",    group:"Oilseeds", kind:"sesame",    about:"Natural white, black and hulled.", spec:"Purity %, oil content, colour"},
+  {name:"Onions",         group:"Fresh produce", kind:"onion",       about:"Fresh red onions in mesh bags.", spec:"Size in mm, bag weight"},
+  {name:"Grapes",         group:"Fresh produce", kind:"grape",       about:"Fresh table grapes, white and coloured.", spec:"Variety, berry size, box weight"},
+  {name:"Pomegranates",   group:"Fresh produce", kind:"pomegranate", about:"Fresh fruit in cartons.", spec:"Fruit weight, box weight"},
+  {name:"Mangoes",        group:"Fresh produce", kind:"mango",       about:"Fresh fruit in season.", spec:"Variety, fruit weight, air or sea"},
+  {name:"Bananas",        group:"Fresh produce", kind:"banana",      about:"Green Cavendish in cartons.", spec:"Hand size, box weight"}
+];
+</script>
+</head>
+<body>
+
+<header><div class="in">
+  <a class="logo" href="#home">Equator Trade Venture</a>
+  <nav aria-label="Main"><a href="#products">Products</a><a href="#about">About</a><a href="#order">How to order</a><a href="#quality">Quality</a><a href="#shipping">Shipping</a></nav>
+  <a class="btn" href="#enquiry">Get a quote</a>
+</div></header>
+
+<main>
+<section class="hero" id="home">
+  <div class="in">
+    <h1>Agricultural products from India, exported to your port</h1>
+    <div>
+      <p>Equator Trade Venture supplies Indian rice, grains, spices, pulses, oilseeds and fresh produce to importers, wholesalers and food processors.</p>
+      <div class="go"><a class="btn" href="#enquiry">Send an enquiry</a><a class="btn alt" href="#products">See products</a></div>
+    </div>
+  </div>
+  <svg id="scene" viewBox="0 0 1240 430" preserveAspectRatio="xMidYMax slice" role="group" aria-label="Open jute sacks of farm produce. Choose one to ask for a quote."></svg>
+</section>
+
+<section class="band" id="products"><div class="in">
+  <div class="top"><h2>What we export</h2><p>Each product has a few details that decide its price. Include them in your enquiry so we can quote accurately. Availability depends on the season and on current Indian export rules.</p></div>
+  <div class="pick" id="pick" role="group" aria-label="Filter products"></div>
+  <div class="goods" id="goods"></div>
+</div></section>
+
+<section class="band about" id="about"><div class="in">
+  <div class="top">
+    <h2>An Indian exporter that buys to your specification</h2>
+    <div>
+      <p>Equator Trade Venture is a merchant exporter based in India. You tell us the product, grade and packing you need, and we source it to match your order.</p>
+      <p>You deal with one contact for sourcing, packing, shipping and documents, from the first enquiry until the goods are on their way.</p>
+    </div>
+  </div>
+  <dl id="regs"></dl>
+</div></section>
+
+<section class="band steps" id="order"><div class="in">
+  <h2>From enquiry to delivery</h2>
+  <ol>
+    <li><h3>Enquiry</h3><p>You send the product, specification, quantity and destination port.</p></li>
+    <li><h3>Quotation</h3><p>We reply with price, packing, shipping terms and validity.</p></li>
+    <li><h3>Sample</h3><p>You check a sample against your specification before you commit.</p></li>
+    <li><h3>Contract</h3><p>We agree quality, payment terms and shipment date in writing.</p></li>
+    <li><h3>Shipment</h3><p>Goods are packed and loaded, and you receive the shipping documents.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" id="quality"><div class="in trio">
+  <h2>Quality is agreed before anything is loaded</h2>
+  <div><h3>Written specification</h3><p>Grade, moisture, purity, size and packing go into the contract, so both sides check against the same numbers.</p></div>
+  <div><h3>Approved sample</h3><p>The sample you approve is the reference for the goods we buy for your order.</p></div>
+  <div><h3>Check before shipment</h3><p>Goods are checked before loading. If you want an independent inspection or laboratory test, tell us and we will include it in the quotation.</p></div>
+</div></section>
+
+<section class="band ship" id="shipping"><div class="in trio">
+  <h2>Packed, documented and ready for customs</h2>
+  <div><h3>Packing</h3><ul><li>Jute or woven PP bags</li><li>Mesh bags for onions, cartons for fruit</li><li>Retail packs on request</li><li>Your own brand, if you supply the artwork</li></ul></div>
+  <div><h3>Shipping terms</h3><ul><li>FOB: you arrange the sea freight</li><li>CFR: freight to your port included</li><li>CIF: freight and insurance included</li></ul></div>
+  <div><h3>Documents</h3><ul><li>Commercial invoice and packing list</li><li>Bill of lading</li><li>Certificate of origin (India)</li><li>Phytosanitary and fumigation certificates, where your country requires them</li></ul></div>
+</div></section>
+
+<section class="band ask" id="enquiry"><div class="in">
+  <div class="side">
+    <h2>Tell us what you need</h2>
+    <p>The more you can specify, the closer our first quotation will be. If you are unsure about something, leave it blank and we will ask.</p>
+    <dl id="contact"></dl>
+  </div>
+  <div>
+  <form id="form">
+    <div><label for="f-name">Your name</label><input id="f-name" name="Name" autocomplete="name" required></div>
+    <div><label for="f-company">Company <i>(optional)</i></label><input id="f-company" name="Company" autocomplete="organization"></div>
+    <div><label for="f-email">Email</label><input id="f-email" name="Email" type="email" autocomplete="email" required></div>
+    <div><label for="f-phone">Phone or WhatsApp <i>(optional)</i></label><input id="f-phone" name="Phone" type="tel" autocomplete="tel" placeholder="With country code"></div>
+    <div><label for="f-product">Product</label><select id="f-product" name="Product" required></select></div>
+    <div><label for="f-qty">Quantity</label><div class="qty"><input id="f-qty" name="Quantity" type="number" min="0" step="any" inputmode="decimal" required><select id="f-unit" name="Unit" aria-label="Quantity unit"><option>Metric tons</option><option>20 ft containers</option><option>40 ft containers</option><option>Kilograms</option></select></div></div>
+    <div><label for="f-country">Country</label><input id="f-country" name="Country" autocomplete="country-name" required></div>
+    <div><label for="f-port">Destination port <i>(optional)</i></label><input id="f-port" name="Destination port"></div>
+    <div class="wide"><label for="f-terms">Shipping terms</label><select id="f-terms" name="Shipping terms"><option>Not sure yet</option><option>FOB</option><option>CFR</option><option>CIF</option></select></div>
+    <div class="wide"><label for="f-msg">Specification and packing <i>(optional)</i></label><textarea id="f-msg" name="Details" placeholder="Variety, grade, bag size, when you need it"></textarea></div>
+    <div class="trap" aria-hidden="true"><label for="f-botcheck">Leave empty</label><input id="f-botcheck" tabindex="-1" autocomplete="off"></div>
+    <div class="wide"><button class="btn" id="send">Send enquiry</button></div>
+    <p class="wide" id="note" role="status"></p>
+    <div class="wide" id="fall"></div>
+  </form>
+  <div id="done" tabindex="-1" hidden><h3>Thank you, your enquiry has been sent</h3><p style="margin:12px 0 20px">We will reply to the email address you gave.</p><button class="btn alt" id="again">Send another enquiry</button></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <span class="logo">Equator Trade Venture</span><a href="#products">Products</a><a href="#enquiry">Enquiry</a><a id="foot-mail" hidden></a><a id="foot-tel" hidden></a>
+  <p>© <span id="year"></span> Equator Trade Venture. Exporter of agricultural products from India.</p>
+</div></footer>
+<a class="btn" id="chat" hidden>WhatsApp us</a>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+
+/* ---------- Illustrations ---------- */
+// base = gaps between pieces, n = pieces per 10,000 sq units, tones = piece colours
+const KIND = {
+  rice:{base:"#cdbf98",n:190,tones:["#fffdf4","#f6eed6","#eadfbe"],d:'<ellipse rx="8" ry="2.5"/>'},
+  chilli:{base:"#6d0f0a",n:42,tones:["#c9201a","#a91510","#dd3a25"],d:'<path d="M-24-3C-10-11 12-8 27 7 10 5-8 8-22 5-27 3-27-1-24-3Z"/><path d="M-18-4C-6-8 6-6 15-1" fill="none" stroke="#ff8a6b" stroke-width="1.6"/><path d="M-24 1-34-5" stroke="#5f7a2c" stroke-width="3"/>'},
+  turmeric:{base:"#8a4a08",n:48,tones:["#d98514","#c26f0c","#eb9f2c"],d:'<path d="M-22-5C-12-10-4-6 4-8S20-8 23-1 16 8 6 7-10 9-19 7-28-1-22-5Z"/><path d="M-11-7q3 7 0 15M1-8q3 8 0 15M12-8q3 8 0 15" fill="none" stroke="#7f4306" stroke-width="1.3"/>'},
+  pulses:{base:"#9a6a2c",n:110,tones:["#e8c07c","#dcae63","#f2d298"],d:'<circle r="7.5"/><path d="M-4-4q4-3 7 0" fill="none" stroke="#fff3d6" stroke-width="1.8"/><path d="M5 2l4 2" stroke="#9a6a2c" stroke-width="1.6"/>'},
+  maize:{base:"#a86400",n:100,tones:["#ffc928","#f5b00f","#ffda5e"],d:'<path d="M-8 0C-8-7 2-8 8-4 10-1 10 2 8 4 2 8-8 7-8 0Z"/><path d="M-8 0q0-4 4-5v10q-4-1-4-5Z" fill="#fff0bd"/>'},
+  groundnut:{base:"#7c5226",n:52,tones:["#d9ab68","#c89650","#e6bf84"],d:'<path d="M-20 0C-20-11-7-11-1-6 6-12 21-11 21 0S7 12-1 6C-7 11-20 11-20 0Z"/><path d="M-14-5q5 5 0 10M-7-6q4 6 0 12M7-7q4 7 0 14M14-6q4 6 0 12" fill="none" stroke="#8d5e2b" stroke-width="1.2"/>'},
+  sesame:{base:"#b99c68",n:230,tones:["#fbf0d4","#efdfb6","#e2cd9b"],d:'<path d="M-6 0C-3-4 4-5 6 0 4 5-3 4-6 0Z"/>'},
+  wheat:{base:"#8f5f1f",n:130,tones:["#dca653","#c98f3c","#ebbd70"],d:'<path d="M-10 0C-6-6 6-6 10 0 6 6-6 6-10 0Z"/><path d="M-8 0H8" stroke="#8f5f1f" stroke-width="1.2"/>'},
+  millet:{base:"#8d7a4a",n:170,tones:["#e9dcae","#cfc08a","#b9b596"],d:'<circle r="5.5"/><circle cx="-2" cy="-2" r="1.3" fill="#fffbe6"/>'},
+  cumin:{base:"#4d3714",n:130,tones:["#a5813f","#8c6a2e","#bb9a58"],d:'<path d="M-15 0C-8-5 8-5 15 0 8 5-8 5-15 0Z"/><path d="M-13-1Q0-4 13-1M-13 1Q0 4 13 1" fill="none" stroke="#574019" stroke-width="1"/>'},
+  coriander:{base:"#6f5a26",n:110,tones:["#cdb26a","#b79b52","#dcc685"],d:'<circle r="7.5"/><path d="M0-7Q-7 0 0 7M0-7Q7 0 0 7M0-7V7" fill="none" stroke="#80692f" stroke-width="1"/><path d="M0-7V-10" stroke="#80692f" stroke-width="1.6"/>'},
+  pigeonpea:{base:"#54240f",n:110,tones:["#b0602f","#964a22","#c67a45"],d:'<circle r="7.5"/><ellipse cx="2" cy="-3" rx="3" ry="1.3" fill="#f5e6cf"/>'},
+  greengram:{base:"#2f3f12",n:130,tones:["#7d9a35","#688529","#95b04b"],d:'<ellipse rx="8" ry="6.3"/><path d="M-3-3.5H3" stroke="#f3f6dc" stroke-width="1.8"/>'},
+  lentil:{base:"#8c3510",n:130,tones:["#ef8546","#e06f2e","#f79f66"],d:'<ellipse rx="8" ry="6.5"/><path d="M-5-2q5-4 10 0" fill="none" stroke="#ffd0ae" stroke-width="1.6"/>'},
+  grape:{base:"#53691d",n:32,up:1,tones:["#b9cf62","#a5bf4b","#cbdc80"],d:'<ellipse rx="14" ry="18"/><ellipse cx="-5" cy="-7" rx="3" ry="6" fill="#f3f8d2" opacity=".8"/><circle cy="17" r="1.6" fill="#5c6f22"/>'},
+  pomegranate:{base:"#5e0d18",n:15,up:1,tones:["#c12a3a","#a81f30","#d4434c"],d:'<path d="M-9-24-12-38-4-32 0-40 4-32 12-38 9-24Z"/><circle r="27"/><path d="M-17-9q4-9 11-11" fill="none" stroke="#ffb9b0" stroke-width="4" stroke-linecap="round"/><path d="M12-23C28-10 26 14 8 25 18 10 20-8 12-23Z" fill="#5e0d18" opacity=".3"/>'},
+  mango:{base:"#a85208",n:15,up:1,tones:["#ffb52b","#f79a1c","#ffc84e"],d:'<path d="M-4-30C18-32 30-10 24 10 18 30-6 34-19 20-32 4-24-28-4-30Z"/><path d="M-4-30C10-31 22-22 25-8 10-14-2-18-4-30Z" fill="#dd4a24" opacity=".55"/><path d="M-4-30-7-38" stroke="#5f4a1c" stroke-width="3"/><path d="M-18-8q2-10 8-13" fill="none" stroke="#fff0b8" stroke-width="3.5" stroke-linecap="round"/>'},
+  banana:{base:"#3c5a14",n:22,up:1,tones:["#a9c43c","#93b02e","#bfd458"],d:'<path d="M-36-16C-22 8 12 12 34-10L39-7C26 24-24 26-42-11Z"/><path d="M-38-12C-22 16 16 18 36-8" fill="none" stroke="#5f7d1c" stroke-width="1.5"/><path d="M34-10l5-5 3 4-3 4Z" fill="#4a3a16"/>'},
+  onion:{base:"#4f1430",n:17,up:1,tones:["#a33a63","#8c2b52","#b9507a"],d:'<path d="M0-31C3-22 25-18 25 2 25 17 12 23 0 23S-25 17-25 2C-25-18-3-22 0-31Z"/><path d="M0-25C-16-10-16 12-3 23M0-25C16-10 16 12 3 23M0-25V23" fill="none" stroke="#e3a0bb" stroke-width="1.3"/><path d="M-17-5q3-7 8-9" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>'}
+};
+const rng = s => () => (s = (s * 16807) % 2147483647) / 2147483647;
+
+// Scatter pieces over a w x h box; top(x) gives the surface height at x
+function pile(kind, w, h, top, seed){
+  const k = KIND[kind], r = rng(seed), out = [];
+  for(let i = 0, n = Math.round(w * h / 1e4 * k.n); i < n; i++){
+    const x = r() * w, y = r() * h;
+    if(y >= top(x)) out.push([x, y, k.up ? r()*50-25 : r()*360, k.tones[i % 3]]);
+  }
+  return out.sort((a, b) => a[1] - b[1]).map(p =>
+    `<g transform="translate(${p[0].toFixed(1)} ${p[1].toFixed(1)}) rotate(${p[2]|0})" fill="${p[3]}">${k.d}</g>`).join("");
+}
+
+function sack(p, i, x, y, s){
+  const k = KIND[p.kind], dome = px => 74 * (1 - Math.sqrt(Math.max(0, 1 - ((px-92)/92)**2)));
+  return `<a href="#enquiry" data-p="${esc(p.name)}" aria-label="Ask for a quote: ${esc(p.name)}"><g transform="translate(${x} ${y}) scale(${s})">
+  <ellipse cx="22" cy="222" rx="142" ry="17" fill="#0a2a1c" opacity=".55"/>
+  <g class="sack">
+   <path d="M-100 0C-124 70-126 160-108 214-60 232 60 232 108 214 126 160 124 70 100 0Z" fill="url(#jute)"/>
+   <path d="M-100 0C-124 70-126 160-108 214-60 232 60 232 108 214 126 160 124 70 100 0Z" fill="url(#weave)"/>
+   <path d="M52 20C74 90 72 170 50 226 76 223 98 219 108 214 126 160 124 70 100 0Z" fill="#6e4717" opacity=".3"/>
+   <path d="M-84 40C-98 90-98 150-88 196M-58 34q-8 30-6 56M30 32q8 24 5 46" fill="none" stroke="#6e4717" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/>
+   <ellipse rx="102" ry="27" fill="#5c3c14"/>
+   <path d="M-92 4C-92-98 92-98 92 4 60 28-60 28-92 4Z" fill="${k.base}"/>
+   <g transform="translate(-92 -72)">${pile(p.kind, 184, 88, dome, 41 + i * 97)}</g>
+   <path d="M-104-2C-100 32 100 32 104-2 112 8 110 22 102 27 60 50-60 50-102 27-110 22-112 8-104-2Z" fill="#dcb678"/>
+   <path d="M-102 27C-60 50 60 50 102 27" fill="none" stroke="#7d5420" stroke-opacity=".6" stroke-width="4"/>
+   <text y="140"${p.sack.length > 7 ? ' textLength="156" lengthAdjust="spacingAndGlyphs"' : ""}>${esc(p.sack)}</text>
+   <path d="M-62 156H62" stroke="#3c2a12" stroke-width="4" stroke-dasharray="26 5"/>
+  </g></g></a>`;
+}
+
+const sacks = PRODUCTS.filter(p => p.sack).slice(0, 5);
+const rows = Array.from({length:25}, (_, i) => `<path d="M${620+(i-12)*26} 206 L${620+(i-12)*190} 430" stroke="#2f7a43" stroke-width="5"/>`).join("");
+// back sacks are drawn first so the front ones overlap them
+const spots = [[620,188,1.02],[372,178,.9],[868,178,.9],[140,186,.98],[1100,186,.98]];
+$("scene").innerHTML = `<defs>
+ <linearGradient id="jute"><stop stop-color="#e0bb7e"/><stop offset="1" stop-color="#bd8d4b"/></linearGradient>
+ <pattern id="weave" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 1.5H7M1.5 0V7" stroke="#7d5420" stroke-opacity=".22" stroke-width="1.5"/></pattern>
+ <linearGradient id="land" x2="0" y2="1"><stop stop-color="#2b6b3c"/><stop offset="1" stop-color="#123d2a"/></linearGradient></defs>
+ <circle cx="620" cy="206" r="200" fill="#ffd766"/><circle cx="620" cy="206" r="150" fill="#ffe99f"/>
+ <path d="M-400 206V170Q-200 120 40 158T420 176 820 168 1180 150 1640 170V206Z" fill="#d99a10"/>
+ <path d="M-400 200H1640V430H-400Z" fill="url(#land)"/>${rows}
+ ${sacks.map((p, i) => sack(p, i, ...spots[i])).join("")}`;
+
+/* ---------- Product list ---------- */
+const groups = [...new Set(PRODUCTS.map(p => p.group))];
+$("pick").innerHTML = ["All products", ...groups].map((g, i) => `<button type="button" aria-pressed="${!i}" data-g="${i ? esc(g) : ""}">${esc(g)}</button>`).join("");
+$("pick").onclick = e => {
+  const b = e.target.closest("button");
+  if(!b) return;
+  for(const x of $("pick").children) x.setAttribute("aria-pressed", x === b);
+  for(const a of $("goods").querySelectorAll("[data-group]")) a.hidden = !!b.dataset.g && a.dataset.group !== b.dataset.g;
+};
+
+$("goods").innerHTML = PRODUCTS.map((p, i) => `<article data-group="${esc(p.group)}">
+ <svg viewBox="0 0 280 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="280" height="150" fill="${KIND[p.kind].base}"/>${pile(p.kind, 280, 160, () => 0, 7 + i * 31)}</svg>
+ <h3>${esc(p.name)}</h3><p>${esc(p.about)}</p><p class="spec">Tell us: ${esc(p.spec)}</p>
+ <a href="#enquiry" data-p="${esc(p.name)}" aria-label="Ask for a quote: ${esc(p.name)}">Ask for a quote</a></article>`).join("")
+  + `<article class="other"><h3>Need something else?</h3><p>Send us your requirement for any other Indian farm product and we will tell you if we can source it.</p><a href="#enquiry" data-p="Something else">Send your requirement</a></article>`;
+
+$("f-product").innerHTML = `<option value="">Choose a product</option>` +
+  groups.map(g => `<optgroup label="${esc(g)}">${PRODUCTS.filter(p => p.group === g).map(p => `<option>${esc(p.name)}</option>`).join("")}</optgroup>`).join("") + `<option>Several products</option><option>Something else</option>`;
+
+/* ---------- Contact details ---------- */
+const wa = CONFIG.whatsapp.replace(/\D/g, "");
+const row = (t, v, href) => v ? `<dt>${t}</dt><dd>${href ? `<a href="${esc(href)}">${esc(v)}</a>` : esc(v)}</dd>` : "";
+$("contact").innerHTML = row("Email", CONFIG.email, "mailto:" + CONFIG.email) + row("WhatsApp", wa && "+" + wa, "https://wa.me/" + wa)
+  + row("Phone", CONFIG.phone, "tel:" + CONFIG.phone.replace(/[^\d+]/g, "")) + row("Location", CONFIG.address);
+$("regs").innerHTML = Object.entries(CONFIG.registrations).filter(r => r[1].trim()).map(r => `<div><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></div>`).join("");
+const link = (id, text, href) => { if(text){ const a = $(id); a.textContent = text; a.href = href; a.hidden = false; } };
+link("foot-mail", CONFIG.email, "mailto:" + CONFIG.email);
+link("foot-tel", CONFIG.phone, "tel:" + CONFIG.phone.replace(/[^\d+]/g, ""));
+if(wa){
+  link("chat", "WhatsApp us", `https://wa.me/${wa}?text=${encodeURIComponent("Hello Equator Trade Venture, I would like a quotation for: ")}`);
+  // Hidden beside the form and footer, which carry their own contact links, so it never covers a field
+  const seen = new Set(), chatWatch = new IntersectionObserver(es => {
+    for(const e of es) e.isIntersecting ? seen.add(e.target) : seen.delete(e.target);
+    $("chat").hidden = seen.size > 0;
+  });
+  chatWatch.observe($("enquiry")); chatWatch.observe(document.querySelector("footer"));
+}
+$("year").textContent = new Date().getFullYear();
+
+/* ---------- Enquiry form ---------- */
+const form = $("form"), KEY = "etv-draft";
+const values = () => Object.fromEntries(new FormData(form));
+const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify(values())); } catch {} };
+try { for(const [n, v] of Object.entries(JSON.parse(sessionStorage.getItem(KEY)) || {})) if(form.elements[n]) form.elements[n].value = v; } catch {}
+form.addEventListener("input", save);
+
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-p]");
+  if(a){ $("f-product").value = a.dataset.p; save(); }
+});
+
+// If the enquiry cannot be sent directly, give the buyer another way to deliver it
+function fallback(message, text, subject){
+  $("note").textContent = message;
+  $("fall").innerHTML = (wa ? `<a class="btn alt" href="https://wa.me/${wa}?text=${encodeURIComponent(text)}">Send by WhatsApp</a>` : "")
+    + (CONFIG.email ? `<a class="btn alt" href="mailto:${esc(CONFIG.email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}">Send by email</a>` : "")
+    + `<button type="button" class="btn alt" id="copy">Copy enquiry</button>`;
+  $("copy").onclick = async e => {
+    const b = e.currentTarget;
+    try { await navigator.clipboard.writeText(text); b.textContent = "Copied"; } catch { b.textContent = "Copy was blocked"; }
+  };
+}
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if($("f-botcheck").value) return;
+  const v = values(), subject = `Enquiry: ${v.Product}, ${v.Quantity} ${v.Unit}, ${v.Country}`;
+  const text = Object.entries(v).filter(x => x[1]).map(x => x.join(": ")).join("\n");
+  $("note").textContent = ""; $("fall").innerHTML = "";
+  if(!CONFIG.formKey){
+    const other = wa || CONFIG.email;
+    return fallback(other ? "Your enquiry is ready. Choose how to send it:" : "This form is not connected yet, so nothing was sent.", text, subject);
+  }
+  $("send").disabled = true; $("send").textContent = "Sending…";
+  try {
+    const r = await fetch("https://api.web3forms.com/submit", {method:"POST", headers:{"Content-Type":"application/json", Accept:"application/json"},
+      body:JSON.stringify({...v, access_key:CONFIG.formKey, subject, from_name:"Equator Trade Venture website", replyto:v.Email})});
+    const j = await r.json();
+    if(!r.ok || !j.success) throw 0;
+    form.reset(); try { sessionStorage.removeItem(KEY); } catch {}
+    form.hidden = true; $("done").hidden = false; $("done").focus();
+  } catch { fallback("Your enquiry could not be sent. Nothing you typed is lost. Try again, or use another way:", text, subject); }
+  $("send").disabled = false; $("send").textContent = "Send enquiry";
+});
+$("again").onclick = () => { $("done").hidden = true; form.hidden = false; $("f-name").focus(); };
+}
+</script>
+</body>
+</html>
